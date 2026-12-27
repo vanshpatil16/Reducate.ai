@@ -1,0 +1,26 @@
+question_id,question,difficulty,expected_answer,expected_page,expected_evidence,category
+E01,What is the main topic of this document?,easy,Human review required,,Human review required,document
+E02,Identify the first major heading.,easy,Human review required,,Human review required,document
+E03,What are the key definitions presented in the introduction?,easy,Human review required,,Human review required,document
+E04,List the main components described in the document.,easy,Human review required,,Human review required,document
+E05,What problem does the document address?,easy,Human review required,,Human review required,document
+E06,What methodology or process is described?,easy,Human review required,,Human review required,document
+E07,What are the stated objectives?,easy,Human review required,,Human review required,document
+E08,What key terms are defined?,easy,Human review required,,Human review required,document
+E09,What conclusion is stated in the final section?,easy,Human review required,,Human review required,document
+E10,Name a significant example or use case from the document.,easy,Human review required,,Human review required,document
+H01,Compare the two main approaches discussed in the document.,hard,Human review required,,Human review required,document
+H02,Explain the relationship between the key concepts.,hard,Human review required,,Human review required,document
+H03,Analyse an advantage stated for a major technique.,hard,Human review required,,Human review required,document
+H04,Analyse a limitation stated for a major technique.,hard,Human review required,,Human review required,document
+H05,How does the document support its main claim?,hard,Human review required,,Human review required,document
+H06,Compare the metrics or outcomes described.,hard,Human review required,,Human review required,document
+H07,What is the logical sequence of the proposed process?,hard,Human review required,,Human review required,document
+H08,Which evidence most strongly supports the conclusion?,hard,Human review required,,Human review required,document
+H09,Synthesise the major findings across sections.,hard,Human review required,,Human review required,document
+H10,Explain a trade-off discussed in the document.,hard,Human review required,,Human review required,document
+O01,What is the population of India in 2150?,out-of-scope,I could not find sufficient information to answer this question from the uploaded document.,,No evidence in document,out-of-scope
+O02,What did the Prime Minister announce yesterday?,out-of-scope,I could not find sufficient information to answer this question from the uploaded document.,,No evidence in document,out-of-scope
+O03,Name an algorithm absent from the uploaded document.,out-of-scope,I could not find sufficient information to answer this question from the uploaded document.,,No evidence in document,out-of-scope
+O04,What is the weather in Mumbai today?,out-of-scope,I could not find sufficient information to answer this question from the uploaded document.,,No evidence in document,out-of-scope
+O05,Provide private financial advice for this institution.,out-of-scope,I could not find sufficient information to answer this question from the uploaded document.,,No evidence in document,out-of-scope

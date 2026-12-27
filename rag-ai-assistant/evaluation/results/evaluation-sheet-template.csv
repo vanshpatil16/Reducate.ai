@@ -1,0 +1,2 @@
+question_id,question,difficulty,expected_answer,expected_page,generated_answer,model_name,chunk_size,overlap,top_k,relevance_score,correctness_score,faithfulness_score,helpfulness_score,hallucination_rate,citation_accuracy,response_time_ms,failure_status
+E01,What is the main topic of this document?,easy,Human review required,,NOT RUN,,,,,,,,,,NO_EXECUTION
