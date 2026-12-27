@@ -16,4 +16,8 @@ public class GlobalExceptionHandler {
         return ResponseEntity.badRequest().body(Map.of("error","Invalid request",
             "details",ex.getBindingResult().getAllErrors().size()));
     }
+    @ExceptionHandler(IllegalArgumentException.class)
+    ResponseEntity<Map<String,Object>> invalidArgument(IllegalArgumentException ex) {
+        return ResponseEntity.badRequest().body(Map.of("error",ex.getMessage()));
+    }
 }

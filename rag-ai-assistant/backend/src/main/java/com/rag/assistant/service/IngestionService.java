@@ -30,8 +30,10 @@ public class IngestionService {
         String name=Objects.requireNonNull(file.getOriginalFilename());
         if(!name.toLowerCase(Locale.ROOT).endsWith(".pdf")) throw new IllegalArgumentException("Only PDF files are accepted");
         if(file.isEmpty()) throw new IllegalArgumentException("Empty file");
-        byte[] header=new byte[Math.min(5,(int)file.getSize())];
-        file.getInputStream().read(header);
+        byte[] header;
+        try(var input=file.getInputStream()) {
+            header=input.readNBytes(5);
+        }
         if(!new String(header,java.nio.charset.StandardCharsets.US_ASCII).startsWith("%PDF-"))
             throw new IllegalArgumentException("File content is not a valid PDF");
         Path dir=Paths.get(storageDirectory);Files.createDirectories(dir);

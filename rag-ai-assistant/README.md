@@ -4,7 +4,7 @@ A production-style local document intelligence assistant built with Java 21, Spr
 
 ## Features
 - PDF upload and asynchronous page-preserving ingestion
-- 500-token chunks with 75-token overlap
+- Configurable 500-word chunks with 75-word overlap (approximate tokenizer-free budget)
 - Local BGE-M3 embeddings and Qwen/Gemma local generation
 - Qdrant dense retrieval with document-level metadata isolation
 - Grounded answers with exact chunk and page citations
